@@ -1,0 +1,4 @@
+interface:
+  display_name: "强化营/洪榕笔记生产线"
+  short_description: "把强化营课程、复盘课和洪榕直播转成统一风格课程笔记与交易观察方案。"
+  default_prompt: "请按强化营/洪榕直播笔记生产线，整理这份课程或直播记录：<文件路径>"

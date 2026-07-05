@@ -1,0 +1,16 @@
+{
+  "name": "hgl-skills",
+  "description": "Portable Codex skills for Hong Gong Lue / Weilie C review workflows.",
+  "version": "2026.07.05",
+  "copyright": "Copyright (c) 2026 Ziran Feng / yydhYYDH. All rights reserved.",
+  "license": "HGL-Skills-Custom",
+  "skills": [
+    "hong-rong-perspective",
+    "weilie-c-mentor",
+    "qianghua-hongrong-notes"
+  ],
+  "defaultInstallTarget": "~/.agents/skills",
+  "optionalDependencies": [
+    "python-docx>=1.1"
+  ]
+}
